@@ -228253,18 +228253,17 @@
 
 ##RECORD################################################################
 
-00#VERS#CLENGTH##: 1835436
-00#VERS#LENGTH###: 436716
+00#VERS#CLENGTH##: 1830325
+00#VERS#LENGTH###: 435520
 00#VERS#URI######: 0428IbnSina.HidayaFiMantiq.AOCP20251104023Vols-ara1
 80#VERS#BASED####: permalink, permalink, permalink
 80#VERS#COLLATED#: permalink, permalink, permalink
 80#VERS#LINKS####: all@id, vol1@id, vol2@id, vol3@id, volX@id
 90#VERS#ANNOTATOR: the name of the annotator (latin characters; please use
     consistently)
-90#VERS#COMMENT##: a free running comment here; you can add as many lines
-    as you see fit; the main goal of this comment section is to have a place to
-    record valuable information, which is difficult to formalize into the above
-    given categories.
+90#VERS#COMMENT##: PV removed a full-page footnote that continues
+    on three pages: vol. 2 pp. 25-27. Page numbers of volume 2
+    are off by one in the text (PageV02P027 contains the text of p. 28)
 90#VERS#DATE#####: YYYY-MM-DD
 90#VERS#ISSUES###: PRIMARY_VERSION
 00#BOOK#URI######: 0428IbnSina.HidayaFiMantiq
@@ -392656,7 +392655,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -392715,7 +392714,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -392773,7 +392772,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -392833,7 +392832,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -392892,7 +392891,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -392952,7 +392951,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -393010,7 +393009,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -393069,7 +393068,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -393129,7 +393128,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -393189,7 +393188,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -393249,7 +393248,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -393303,7 +393302,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -393360,7 +393359,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -393417,7 +393416,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -393476,7 +393475,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
@@ -393536,7 +393535,7 @@
 10#AUTH#KUNYA##AR: Abī ʿAbd Allāh
 10#AUTH#LAQAB##AR: Ǧamāl al-Dīn
 10#AUTH#NASAB##AR: b. ʿAbd Allāh b. Muḥammad b. ʿAbd Allāh b. Mālik
-10#AUTH#NISBA##AR: al-Ṭāʿī al-Ǧayyānī
+10#AUTH#NISBA##AR: al-Ṭāʾī al-Ǧayyānī
 10#AUTH#SHUHRA#AR: Ibn Fulān al-Fulānī
 20#AUTH#BORN#####: Andalus_RE, JAYYAN_038W377N_S
 20#AUTH#DIED#####: DIMASHQ_363E335N_S
